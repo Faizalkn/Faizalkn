@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hi, I'm Faizal
 
-<!--
-**muhammed-Faizal/muhammed-Faizal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Full-Stack Developer** passionate about building clean,
+responsive, and user-friendly web applications.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** JavaScript, HTML5, CSS3, SQL
+
+**Frontend:** React.js, Angular, Next.js, JavaScript, HTML5, CSS3
+
+**Backend:** Node.js, Express.js, REST APIs, Python, Django
+
+**Database:** MongoDB, MySQL
+
+**Tools:** Git, GitHub, VS Code, Postman, Vercel
+
+## 📚 Currently Learning
+
+- Data Structures & Algorithms
+- Advanced JavaScript
+- React.js
+- Node.js & Express.js
+- Full-Stack Development
+
+## 🌐 Portfolio
+
+🔗 [My Portfolio](https://portfolio-q4cm.vercel.app/)
+
+## 📬 Contact
+
+💼 GitHub: [muhammed-Faizal](https://github.com/muhammed-Faizal)
