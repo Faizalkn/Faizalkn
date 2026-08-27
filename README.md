@@ -30,3 +30,4 @@ responsive, and user-friendly web applications.
 ## 📬 Contact
 
 💼 GitHub: [muhammed-Faizal](https://github.com/muhammed-Faizal)
+Linked in : www.linkedin.com/in/muhammedfaizalkn
