@@ -56,18 +56,6 @@
 
 </div>
 
----
-
-## 📚 Currently Learning
-
-- Advanced JavaScript
-- React.js
-- Node.js & Express.js
-- Data Structures & Algorithms
-- Full-Stack Development
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
