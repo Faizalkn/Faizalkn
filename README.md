@@ -72,23 +72,7 @@ A MERN stack application designed to help citizens report local civic issues and
 
 **Tech Used:** React.js, Node.js, Express.js, MongoDB, JWT, Leaflet
 
----
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Faizalkn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Faizalkn&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Faizalkn&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 ## 🤝 Connect With Me
 
